@@ -1,7 +1,26 @@
 {
-  "version": 20261212133649,
-  "shapes": [],
+  "version": 20261212220305,
+  "shapes": [
+    {
+      "id": "sdefdc5efa1",
+      "name": "海边小别墅",
+      "intro": "周末去海边住两天吧，想去普吉还是巴厘～",
+      "full": "shapes/sdefdc5efa1-full.png",
+      "silhouette": "shapes/sdefdc5efa1-silhouette.png",
+      "fullHash": "e498917fa25f",
+      "silhouetteHash": "728311d79ffa"
+    },
+    {
+      "id": "s800240ca32",
+      "name": "远航独木舟",
+      "intro": "两条船身手拉手出海，喝够水才有力气划到下一座岛！",
+      "full": "shapes/s800240ca32-full.png",
+      "silhouette": "shapes/s800240ca32-silhouette.png",
+      "fullHash": "defeb8205b99",
+      "silhouetteHash": "ded34a5bf6a4"
+    }
+  ],
   "tips": [],
   "reminders": [],
-  "updated": "2026-12-12 13:36"
+  "updated": "2026-12-12 22:03"
 }
